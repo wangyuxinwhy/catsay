@@ -1,5 +1,12 @@
 #!/bin/bash
 
+VERSION="1.0.1"
+
+if [[ "$1" == "--version" || "$1" == "-v" ]]; then
+    echo "catsay $VERSION"
+    exit 0
+fi
+
 message="${1:-Meow!}"
 len=${#message}
 border=$(printf '%*s' "$((len + 2))" | tr ' ' '-')
