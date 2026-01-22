@@ -1,0 +1,14 @@
+#!/bin/bash
+
+message="${1:-Meow!}"
+len=${#message}
+border=$(printf '%*s' "$((len + 2))" | tr ' ' '-')
+
+echo " $border "
+echo "| $message |"
+echo " $border "
+echo '  \'
+echo '   \'
+echo '    /\_/\'
+echo '   ( o.o )'
+echo '    > ^ <'
